@@ -25,4 +25,4 @@ mydb
 
 # 根目录的 PyCharm 示例和本地 SQLAlchemy 练习（含数据库凭据）
 /main.py
-/atuguigu/test/sqlalchemy/
+/app/test/sqlalchemy/
