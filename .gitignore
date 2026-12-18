@@ -1,0 +1,28 @@
+# 本地环境变量，保留配置示例
+.env
+.env.*
+!.env.example
+
+# Python 虚拟环境和缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyCharm 本地配置
+.idea/
+
+# 本地数据库、日志和压缩包
+*.db
+*.sqlite
+*.sqlite3
+mydb
+*.log
+*.zip
+
+# 根目录的 PyCharm 示例和本地 SQLAlchemy 练习（含数据库凭据）
+/main.py
+/atuguigu/test/sqlalchemy/
